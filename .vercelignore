@@ -1,0 +1,8 @@
+# Internal docs / research — not part of the app, no need to upload to Vercel
+reference/
+continue.md
+plan.md
+AGENTS.md
+CLAUDE.md
+scripts/
+tests/
